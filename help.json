@@ -9,6 +9,22 @@
    },
    "items": [
     {
+     "id": "v31",
+     "kind": "video",
+     "title": {
+      "en": "Quick video",
+      "ar": "الفيديو السريع"
+     },
+     "url": {
+      "en": "https://youtu.be/vE_W82MScr8",
+      "ar": "https://youtu.be/nK_pGeefnPo"
+     },
+     "seconds": {
+      "en": 166,
+      "ar": 168
+     }
+    },
+    {
      "id": "quick",
      "kind": "pdf",
      "title": {
@@ -68,6 +84,22 @@
     "ar": "للموارد البشرية"
    },
    "items": [
+    {
+     "id": "v33",
+     "kind": "video",
+     "title": {
+      "en": "Quick video for HR",
+      "ar": "الفيديو السريع للموارد البشرية"
+     },
+     "url": {
+      "en": "https://youtu.be/kaABoi9aEKY",
+      "ar": "https://youtu.be/u-tKwdo9wUg"
+     },
+     "seconds": {
+      "en": 138,
+      "ar": 141
+     }
+    },
     {
      "id": "quick-hr",
      "kind": "pdf",
