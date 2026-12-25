@@ -1,0 +1,99 @@
+{
+ "version": 1,
+ "groups": [
+  {
+   "id": "start",
+   "title": {
+    "en": "",
+    "ar": ""
+   },
+   "items": [
+    {
+     "id": "quick",
+     "kind": "pdf",
+     "title": {
+      "en": "Quick guide",
+      "ar": "الدليل السريع"
+     },
+     "url": {
+      "en": "https://mrabdoz.github.io/onedesk-help/pdf/OneDesk-quick-guide-employees-EN.pdf",
+      "ar": "https://mrabdoz.github.io/onedesk-help/pdf/OneDesk-quick-guide-employees-AR.pdf"
+     }
+    },
+    {
+     "id": "manual",
+     "kind": "pdf",
+     "title": {
+      "en": "User manual",
+      "ar": "دليل المستخدم"
+     },
+     "url": {
+      "en": "https://mrabdoz.github.io/onedesk-help/pdf/OneDesk-user-manual-employees-EN.pdf",
+      "ar": "https://mrabdoz.github.io/onedesk-help/pdf/OneDesk-user-manual-employees-AR.pdf"
+     }
+    }
+   ],
+   "for": "all"
+  },
+  {
+   "id": "everyday",
+   "title": {
+    "en": "Everyday",
+    "ar": "كل يوم"
+   },
+   "items": [
+    {
+     "id": "v03",
+     "kind": "video",
+     "title": {
+      "en": "Check in and check out",
+      "ar": "الحضور والانصراف"
+     },
+     "url": {
+      "en": "https://youtu.be/rI7UNCUrpq4",
+      "ar": "https://youtu.be/kg2Z_mJvSwQ"
+     },
+     "seconds": {
+      "en": 56,
+      "ar": 62
+     }
+    }
+   ],
+   "for": "all"
+  },
+  {
+   "id": "hr",
+   "title": {
+    "en": "For HR",
+    "ar": "للموارد البشرية"
+   },
+   "items": [
+    {
+     "id": "quick-hr",
+     "kind": "pdf",
+     "title": {
+      "en": "HR quick guide",
+      "ar": "الدليل السريع للموارد البشرية"
+     },
+     "url": {
+      "en": "https://mrabdoz.github.io/onedesk-help/pdf/OneDesk-quick-guide-HR-EN.pdf",
+      "ar": "https://mrabdoz.github.io/onedesk-help/pdf/OneDesk-quick-guide-HR-AR.pdf"
+     }
+    },
+    {
+     "id": "manual-hr",
+     "kind": "pdf",
+     "title": {
+      "en": "HR manual",
+      "ar": "دليل الموارد البشرية"
+     },
+     "url": {
+      "en": "https://mrabdoz.github.io/onedesk-help/pdf/OneDesk-user-manual-HR-EN.pdf",
+      "ar": "https://mrabdoz.github.io/onedesk-help/pdf/OneDesk-user-manual-HR-AR.pdf"
+     }
+    }
+   ],
+   "for": "hr"
+  }
+ ]
+}
