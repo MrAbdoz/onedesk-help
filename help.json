@@ -121,6 +121,38 @@
       "en": 66,
       "ar": 72
      }
+    },
+    {
+     "id": "v10",
+     "kind": "video",
+     "title": {
+      "en": "Updates",
+      "ar": "التحديثات"
+     },
+     "url": {
+      "en": "https://youtu.be/1c5DBYnS4Po",
+      "ar": "https://youtu.be/AhySLwBGPVw"
+     },
+     "seconds": {
+      "en": 49,
+      "ar": 64
+     }
+    },
+    {
+     "id": "v11",
+     "kind": "video",
+     "title": {
+      "en": "Make it yours",
+      "ar": "خلّيه على ذوقك"
+     },
+     "url": {
+      "en": "https://youtu.be/b9YYJoNPvVU",
+      "ar": "https://youtu.be/pMHTzmxBuEc"
+     },
+     "seconds": {
+      "en": 45,
+      "ar": 59
+     }
     }
    ],
    "for": "all"
@@ -194,6 +226,64 @@
      "seconds": {
       "en": 57,
       "ar": 60
+     }
+    },
+    {
+     "id": "v09",
+     "kind": "video",
+     "title": {
+      "en": "Your month",
+      "ar": "شهر حضورك"
+     },
+     "url": {
+      "en": "https://youtu.be/nprbhs7xq2A",
+      "ar": "https://youtu.be/eSh0WLRwgi0"
+     },
+     "seconds": {
+      "en": 51,
+      "ar": 54
+     }
+    }
+   ],
+   "for": "all"
+  },
+  {
+   "id": "web",
+   "title": {
+    "en": "On the web",
+    "ar": "على الويب"
+   },
+   "items": [
+    {
+     "id": "v15",
+     "kind": "video",
+     "title": {
+      "en": "Find your way on the web",
+      "ar": "اعرف طريقك في الويب"
+     },
+     "url": {
+      "en": "https://youtu.be/pqCWTin0pu4",
+      "ar": "https://youtu.be/nop5dxfL9mE"
+     },
+     "seconds": {
+      "en": 53,
+      "ar": 59
+     }
+    },
+    {
+     "id": "v16",
+     "kind": "video",
+     "title": {
+      "en": "Send a request on the web",
+      "ar": "ابعت طلب من الويب"
+     },
+     "url": {
+      "en": "https://youtu.be/0p8fxXYKWKw",
+      "ar": "https://youtu.be/Qig_je4M2qA"
+     },
+     "seconds": {
+      "en": 66,
+      "ar": 64
      }
     }
    ],
