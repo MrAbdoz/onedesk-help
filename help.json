@@ -285,9 +285,83 @@
       "en": 66,
       "ar": 64
      }
+    },
+    {
+     "id": "v17",
+     "kind": "video",
+     "title": {
+      "en": "Explain an attendance gap",
+      "ar": "يوم ناقص في حضورك؟"
+     },
+     "url": {
+      "en": "https://youtu.be/hfCQZ5WYdzI",
+      "ar": "https://youtu.be/yy9WHeSfn2w"
+     },
+     "seconds": {
+      "en": 47,
+      "ar": 47
+     }
     }
    ],
    "for": "all"
+  },
+  {
+   "id": "managers",
+   "title": {
+    "en": "For managers",
+    "ar": "للمديرين"
+   },
+   "items": [
+    {
+     "id": "v12",
+     "kind": "video",
+     "title": {
+      "en": "Your team today",
+      "ar": "فريقك النهارده"
+     },
+     "url": {
+      "en": "https://youtu.be/EfppjngCc6Q",
+      "ar": "https://youtu.be/-xqgxAzq4Tg"
+     },
+     "seconds": {
+      "en": 39,
+      "ar": 50
+     }
+    },
+    {
+     "id": "v13",
+     "kind": "video",
+     "title": {
+      "en": "Approve or reject a request",
+      "ar": "وافق على طلب أو ارفضه"
+     },
+     "url": {
+      "en": "https://youtu.be/gyXHFE9p27c",
+      "ar": "https://youtu.be/pxbc4wGrgho"
+     },
+     "seconds": {
+      "en": 57,
+      "ar": 72
+     }
+    },
+    {
+     "id": "v14",
+     "kind": "video",
+     "title": {
+      "en": "Hand your approvals to a deputy",
+      "ar": "سلّم موافقاتك لنائب"
+     },
+     "url": {
+      "en": "https://youtu.be/ABizCkzX76I",
+      "ar": "https://youtu.be/t5IK0JSHET8"
+     },
+     "seconds": {
+      "en": 52,
+      "ar": 59
+     }
+    }
+   ],
+   "for": "manager"
   },
   {
    "id": "hr",
@@ -334,6 +408,22 @@
      "url": {
       "en": "https://mrabdoz.github.io/onedesk-help/pdf/OneDesk-user-manual-HR-EN.pdf",
       "ar": "https://mrabdoz.github.io/onedesk-help/pdf/OneDesk-user-manual-HR-AR.pdf"
+     }
+    },
+    {
+     "id": "v18",
+     "kind": "video",
+     "title": {
+      "en": "Add an employee",
+      "ar": "ضيف موظف جديد"
+     },
+     "url": {
+      "en": "https://youtu.be/rLl6xDENFTM",
+      "ar": "https://youtu.be/vhA8TlzptMI"
+     },
+     "seconds": {
+      "en": 74,
+      "ar": 67
      }
     }
    ],
