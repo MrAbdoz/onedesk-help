@@ -22,8 +22,9 @@ main{max-width:720px;margin:0 auto;padding:28px 20px 72px}
 .sign svg{flex:none;width:52px;height:52px}
 h2{font-weight:400;font-size:20px;line-height:1.35;margin:30px 0 4px}p{margin:6px 0 0}ul{margin:6px 0 0;padding-inline-start:22px}li{margin:4px 0}
 a{color:var(--link)}small{color:var(--soft);font-size:14px}
+.all{margin-top:20px}
 .lang{display:flex;justify-content:flex-end;margin:0 0 14px;font-size:16px}
-section:not([hidden])+section{border-top:1px solid var(--line);margin-top:56px;padding-top:28px}
+section{scroll-margin-top:40px}section:not([hidden])+section{border-top:1px solid var(--line);margin-top:56px;padding-top:28px}
 .white{--hue:#fff;--on:#15181a}.blue{--hue:#0a4da0;--on:#fff}.green{--hue:#006547;--on:#fff}.black{--hue:#15181a;--on:#fff}
 .signs{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,300px),1fr));gap:12px;margin:12px 0 0}
 .signs a{background:var(--hue);color:var(--on);border-radius:16px;padding:5px;box-shadow:0 0 0 1px var(--line);text-decoration:none}
@@ -48,10 +49,11 @@ a:focus-visible{outline:3px solid var(--link);outline-offset:3px;border-radius:1
 <h2>Guides</h2>
 <nav class="signs">
 <a class="white" href="pdf/OneDesk-Movement-user-manual-EN.pdf"><span><b>User manual</b><i>Step by step. PDF, 42 pages, 9 MB</i></span></a>
-<a class="blue" href="pdf/OneDesk-Movement-quick-guide-people-who-ask-EN.pdf"><span><b>For people who ask</b><i>Quick guide. PDF, 12 pages, 2 MB</i></span></a>
-<a class="green" href="pdf/OneDesk-Movement-quick-guide-drivers-and-messengers-EN.pdf"><span><b>For drivers and messengers</b><i>Quick guide. PDF, 11 pages, 1 MB</i></span></a>
-<a class="black" href="pdf/OneDesk-Movement-quick-guide-administration-EN.pdf"><span><b>For the administration</b><i>Quick guide. PDF, 18 pages, 3 MB</i></span></a>
+<a class="blue" data-for="ask" href="pdf/OneDesk-Movement-quick-guide-people-who-ask-EN.pdf"><span><b>For people who ask</b><i>Quick guide. PDF, 12 pages, 2 MB</i></span></a>
+<a class="green" data-for="drive" href="pdf/OneDesk-Movement-quick-guide-drivers-and-messengers-EN.pdf"><span><b>For drivers and messengers</b><i>Quick guide. PDF, 11 pages, 1 MB</i></span></a>
+<a class="black" data-for="admin" href="pdf/OneDesk-Movement-quick-guide-administration-EN.pdf"><span><b>For the administration</b><i>Quick guide. PDF, 18 pages, 3 MB</i></span></a>
 </nav>
+<p class="all" hidden><a href="#en">All guides and videos</a></p>
 <!-- /guides en -->
 <h2>Signing in</h2>
 <p>Your company's administration gives you a code: a square to scan, or six digits to type. Or it sends you a link by WhatsApp, which shows you where to get the app and signs you in. Each works for one phone and for a limited time. If it is refused, ask for a new one.</p>
@@ -82,10 +84,11 @@ a:focus-visible{outline:3px solid var(--link);outline-offset:3px;border-radius:1
 <h2>الدليل</h2>
 <nav class="signs">
 <a class="white" href="pdf/OneDesk-Movement-user-manual-AR.pdf"><span><b>دليل الاستخدام</b><i>خطوة بخطوة. PDF، ٤٢ صفحة، ٨ ميجا</i></span></a>
-<a class="blue" href="pdf/OneDesk-Movement-quick-guide-people-who-ask-AR.pdf"><span><b>لأصحاب الطلبات</b><i>دليل سريع. PDF، ١٢ صفحة، ٢ ميجا</i></span></a>
-<a class="green" href="pdf/OneDesk-Movement-quick-guide-drivers-and-messengers-AR.pdf"><span><b>للسائقين والمناديب</b><i>دليل سريع. PDF، ١١ صفحة، ١ ميجا</i></span></a>
-<a class="black" href="pdf/OneDesk-Movement-quick-guide-administration-AR.pdf"><span><b>للإدارة</b><i>دليل سريع. PDF، ١٨ صفحة، ٢ ميجا</i></span></a>
+<a class="blue" data-for="ask" href="pdf/OneDesk-Movement-quick-guide-people-who-ask-AR.pdf"><span><b>لأصحاب الطلبات</b><i>دليل سريع. PDF، ١٢ صفحة، ٢ ميجا</i></span></a>
+<a class="green" data-for="drive" href="pdf/OneDesk-Movement-quick-guide-drivers-and-messengers-AR.pdf"><span><b>للسائقين والمناديب</b><i>دليل سريع. PDF، ١١ صفحة، ١ ميجا</i></span></a>
+<a class="black" data-for="admin" href="pdf/OneDesk-Movement-quick-guide-administration-AR.pdf"><span><b>للإدارة</b><i>دليل سريع. PDF، ١٨ صفحة، ٢ ميجا</i></span></a>
 </nav>
+<p class="all" hidden><a href="#ar">كل الأدلة والفيديوهات</a></p>
 <!-- /guides ar -->
 <h2>الدخول</h2>
 <p>إدارة شركتك بتديك كود: مربع تصوّره، أو ست أرقام تكتبهم. أو بتبعتلك لينك على واتساب، بيوريك تنزّل التطبيق منين وبيدخّلك. كل واحد فيهم بيشتغل على موبايل واحد ولفترة محدودة. لو اترفض، اطلب واحد جديد.</p>
@@ -110,12 +113,16 @@ a:focus-visible{outline:3px solid var(--link);outline-offset:3px;border-radius:1
 </section>
 </main>
 <script>
-// One language at a time: the one in the address (#ar), otherwise the browser's. Without a script the page shows both.
+// One language at a time: the one in the address (#ar), otherwise the browser's. #ar-drive, -ask or -admin shows only the guides and videos for these people. Without a script the page shows everything.
 (function () {
-  var all = document.querySelectorAll('section'), doc = document.documentElement;
+  function each(what, f) { [].forEach.call(document.querySelectorAll(what), f); }
   function show() {
-    var l = location.hash === '#ar' || location.hash === '#en' ? location.hash.slice(1) : /^ar/i.test(navigator.language || '') ? 'ar' : 'en', i;
-    for (i = 0; i < all.length; i++) all[i].hidden = all[i].id !== l;
+    var m = /^#(ar|en)(-(ask|drive|admin))?$/.exec(location.hash) || [], l = m[1] || (/^ar/i.test(navigator.language || '') ? 'ar' : 'en'), who = m[3], doc = document.documentElement;
+    each('section', function (e) { e.hidden = e.id !== l; });
+    each('[data-for]', function (e) { e.hidden = !!who && e.getAttribute('data-for').split(' ').indexOf(who) < 0; });
+    each('.signs [data-for]', function (e) { e.style.order = who ? -1 : 0; });
+    each('.all', function (e) { e.hidden = !who; });
+    each('.lang a', function (e) { e.href = '#' + (l === 'ar' ? 'en' : 'ar') + (m[2] || ''); });
     doc.lang = l; doc.dir = l === 'ar' ? 'rtl' : 'ltr';
   }
   addEventListener('hashchange', function () { show(); scrollTo(0, 0); });
