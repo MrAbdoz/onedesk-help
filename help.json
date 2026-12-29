@@ -425,6 +425,86 @@
       "en": 74,
       "ar": 67
      }
+    },
+    {
+     "id": "v19",
+     "kind": "video",
+     "title": {
+      "en": "When somebody leaves",
+      "ar": "لما حد يسيب الشغل"
+     },
+     "url": {
+      "en": "https://youtu.be/42tLUP_5zgg",
+      "ar": "https://youtu.be/EqvCmYXAt3M"
+     },
+     "seconds": {
+      "en": 67,
+      "ar": 59
+     }
+    },
+    {
+     "id": "v20",
+     "kind": "video",
+     "title": {
+      "en": "Shifts and work locations",
+      "ar": "الورديات وأماكن العمل"
+     },
+     "url": {
+      "en": "https://youtu.be/3jKvdLOqmJ0",
+      "ar": "https://youtu.be/G8bT4KZp9vE"
+     },
+     "seconds": {
+      "en": 92,
+      "ar": 84
+     }
+    },
+    {
+     "id": "v21",
+     "kind": "video",
+     "title": {
+      "en": "Leave balances",
+      "ar": "أرصدة الإجازات"
+     },
+     "url": {
+      "en": "https://youtu.be/Alm6JYrDfBs",
+      "ar": "https://youtu.be/cpqJCZrvmio"
+     },
+     "seconds": {
+      "en": 69,
+      "ar": 63
+     }
+    },
+    {
+     "id": "v22",
+     "kind": "video",
+     "title": {
+      "en": "Complete approved requests",
+      "ar": "خلّص الطلبات المعتمدة"
+     },
+     "url": {
+      "en": "https://youtu.be/zA0AITXeiFM",
+      "ar": "https://youtu.be/GliuplAJE68"
+     },
+     "seconds": {
+      "en": 59,
+      "ar": 60
+     }
+    },
+    {
+     "id": "v23",
+     "kind": "video",
+     "title": {
+      "en": "Corrections and documents",
+      "ar": "التصحيحات والمستندات"
+     },
+     "url": {
+      "en": "https://youtu.be/AewRD4J4fA4",
+      "ar": "https://youtu.be/qF9s4bpw0XU"
+     },
+     "seconds": {
+      "en": 70,
+      "ar": 64
+     }
     }
    ],
    "for": "hr"
