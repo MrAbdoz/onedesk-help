@@ -3,11 +3,18 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width,initial-scale=1">
-<title>OneDesk Movement: help and contact</title>
+<title>OneDesk Movement: help</title>
+<meta name="description" content="Guides and help for OneDesk Movement, the app for a company's own drivers, messengers and cars. بالعربي كمان.">
+<link rel="icon" href="icon.png">
+<meta property="og:title" content="OneDesk Movement">
+<meta property="og:description" content="Guides and help, in English and Arabic. شرح التطبيق، بالعربي وبالإنجليزي.">
+<meta property="og:image" content="https://mrabdoz.github.io/onedesk-help/movement/card.jpg">
 <style>
-:root{color-scheme:light dark;--ink:light-dark(#15181a,#eceeed);--soft:light-dark(#5b6266,#a9b0b3);--line:light-dark(#dcdedd,#34393c);--face:light-dark(#fff,#15181a);--link:light-dark(#0a4da0,#7db4f5)}
+@font-face{font-family:Readex;font-weight:300;font-display:swap;src:url(fonts/readex-300.woff2) format("woff2")}
+@font-face{font-family:Readex;font-weight:400;font-display:swap;src:url(fonts/readex-400.woff2) format("woff2")}
+:root{color-scheme:light dark;--ink:light-dark(#15181a,#eceeed);--soft:light-dark(#555c60,#a9b0b3);--line:light-dark(#d5d8d3,#34393c);--face:light-dark(#fff,#15181a);--link:light-dark(#0a4da0,#7db4f5)}
 *{box-sizing:border-box}
-body{margin:0;font:300 17px/1.65 "Segoe UI",system-ui,-apple-system,"Noto Sans Arabic",sans-serif;color:var(--ink);background:var(--face)}
+body{margin:0;font:300 17px/1.65 Readex,"Segoe UI",system-ui,-apple-system,"Noto Sans Arabic",sans-serif;color:var(--ink);background:var(--face)}
 main{max-width:720px;margin:0 auto;padding:28px 20px 72px}
 .sign{background:#0a4da0;color:#fff;border-radius:20px;padding:6px;margin:0 0 26px}
 .sign div{border:2px solid #fff;border-radius:15px;padding:18px 20px;display:flex;align-items:center;justify-content:space-between;gap:16px}
@@ -16,7 +23,20 @@ main{max-width:720px;margin:0 auto;padding:28px 20px 72px}
 h2{font-weight:400;font-size:20px;line-height:1.35;margin:30px 0 4px}p{margin:6px 0 0}ul{margin:6px 0 0;padding-inline-start:22px}li{margin:4px 0}
 a{color:var(--link)}small{color:var(--soft);font-size:14px}
 .lang{display:flex;justify-content:flex-end;margin:0 0 14px;font-size:16px}
-section+section{border-top:1px solid var(--line);margin-top:56px;padding-top:28px}
+section:not([hidden])+section{border-top:1px solid var(--line);margin-top:56px;padding-top:28px}
+.white{--hue:#fff;--on:#15181a}.blue{--hue:#0a4da0;--on:#fff}.green{--hue:#006547;--on:#fff}.black{--hue:#15181a;--on:#fff}
+.signs{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,300px),1fr));gap:12px;margin:12px 0 0}
+.signs a{background:var(--hue);color:var(--on);border-radius:16px;padding:5px;box-shadow:0 0 0 1px var(--line);text-decoration:none}
+.signs a>span{display:block;height:100%;border:2px solid;border-radius:12px;padding:11px 16px 13px}
+.signs b{display:block;font-weight:300;font-size:22px;line-height:1.35}.signs i{display:block;font-style:normal;font-size:14px;line-height:1.5}
+h3{display:flex;align-items:center;gap:10px;font-weight:300;font-size:18px;margin:22px 0 2px}
+h3::before{content:"";width:20px;height:20px;border-radius:6px;background:var(--hue);border:1.5px solid var(--on);box-shadow:0 0 0 1.5px var(--hue),0 0 0 2.5px var(--line)}
+.films{list-style:none;padding:0;margin:0}.films li{margin:0;border-bottom:1px solid var(--line)}
+.films a{display:flex;align-items:center;gap:12px;min-height:50px;padding:8px 0;color:inherit;text-decoration:none}
+.films a::before{content:"";flex:none;width:0;height:0;margin-inline:7px 1px;border-block:7px solid transparent;border-left:12px solid var(--link)}
+.films span{flex:1;min-width:0}.films time{color:var(--soft);font-size:15px}
+a:focus-visible{outline:3px solid var(--link);outline-offset:3px;border-radius:16px}
+@media (hover:hover){.films a:hover span{text-decoration:underline;text-underline-offset:4px;text-decoration-thickness:1px}.signs a:hover{box-shadow:0 0 0 1px var(--line),0 6px 18px rgb(0 0 0/.18)}}
 </style>
 </head>
 <body><main>
@@ -24,6 +44,15 @@ section+section{border-top:1px solid var(--line);margin-top:56px;padding-top:28p
 <div class="lang"><a href="#ar" lang="ar">العربية</a></div>
 <div class="sign"><div><h1><span>OneDesk Movement</span>Help and contact</h1><svg viewBox="0 0 24 24" fill="none" stroke="#fff" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 20V4M5 11l7-7 7 7"/></svg></div></div>
 <p>A work app for companies with drivers, messengers and cars of their own. Staff ask for an errand or a trip, the administration gives it to somebody, and the driver goes.</p>
+<!-- guides en: made by tutorials/help/page.py -->
+<h2>Guides</h2>
+<nav class="signs">
+<a class="white" href="pdf/OneDesk-Movement-user-manual-EN.pdf"><span><b>User manual</b><i>Step by step. PDF, 42 pages, 9 MB</i></span></a>
+<a class="blue" href="pdf/OneDesk-Movement-quick-guide-people-who-ask-EN.pdf"><span><b>For people who ask</b><i>Quick guide. PDF, 12 pages, 2 MB</i></span></a>
+<a class="green" href="pdf/OneDesk-Movement-quick-guide-drivers-and-messengers-EN.pdf"><span><b>For drivers and messengers</b><i>Quick guide. PDF, 11 pages, 1 MB</i></span></a>
+<a class="black" href="pdf/OneDesk-Movement-quick-guide-administration-EN.pdf"><span><b>For the administration</b><i>Quick guide. PDF, 18 pages, 3 MB</i></span></a>
+</nav>
+<!-- /guides en -->
 <h2>Signing in</h2>
 <p>Your company's administration gives you a code: a square to scan, or six digits to type. Or it sends you a link by WhatsApp, which shows you where to get the app and signs you in. Each works for one phone and for a limited time. If it is refused, ask for a new one.</p>
 <p>If your company uses it, the first page also offers "With my OneDesk account" or "Sign in with Microsoft".</p>
@@ -49,6 +78,15 @@ section+section{border-top:1px solid var(--line);margin-top:56px;padding-top:28p
 <div class="lang"><a href="#en" lang="en">English</a></div>
 <div class="sign"><div><h1><span>OneDesk Movement</span>مساعدة وتواصل</h1><svg viewBox="0 0 24 24" fill="none" stroke="#fff" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 20V4M5 11l7-7 7 7"/></svg></div></div>
 <p>تطبيق شغل للشركات اللي عندها سائقين ومناديب وعربيات. الموظف بيطلب مندوب أو مشوار، والإدارة بتختار مين يروح، والسائق بيتحرك.</p>
+<!-- guides ar: made by tutorials/help/page.py -->
+<h2>الدليل</h2>
+<nav class="signs">
+<a class="white" href="pdf/OneDesk-Movement-user-manual-AR.pdf"><span><b>دليل الاستخدام</b><i>خطوة بخطوة. PDF، ٤٢ صفحة، ٨ ميجا</i></span></a>
+<a class="blue" href="pdf/OneDesk-Movement-quick-guide-people-who-ask-AR.pdf"><span><b>لأصحاب الطلبات</b><i>دليل سريع. PDF، ١٢ صفحة، ٢ ميجا</i></span></a>
+<a class="green" href="pdf/OneDesk-Movement-quick-guide-drivers-and-messengers-AR.pdf"><span><b>للسائقين والمناديب</b><i>دليل سريع. PDF، ١١ صفحة، ١ ميجا</i></span></a>
+<a class="black" href="pdf/OneDesk-Movement-quick-guide-administration-AR.pdf"><span><b>للإدارة</b><i>دليل سريع. PDF، ١٨ صفحة، ٢ ميجا</i></span></a>
+</nav>
+<!-- /guides ar -->
 <h2>الدخول</h2>
 <p>إدارة شركتك بتديك كود: مربع تصوّره، أو ست أرقام تكتبهم. أو بتبعتلك لينك على واتساب، بيوريك تنزّل التطبيق منين وبيدخّلك. كل واحد فيهم بيشتغل على موبايل واحد ولفترة محدودة. لو اترفض، اطلب واحد جديد.</p>
 <p>ولو شركتك بتستخدمه، هتلاقي كمان في أول صفحة "بحساب OneDesk" أو "الدخول بحساب Microsoft".</p>
@@ -70,5 +108,19 @@ section+section{border-top:1px solid var(--line);margin-top:56px;padding-top:28p
 <p>High Speed Information Technology<br><a href="mailto:abdelrahmanzaghlool@outlook.com" dir="ltr">abdelrahmanzaghlool@outlook.com</a></p>
 <p><a href="privacy.html#ar">الخصوصية</a></p>
 </section>
-</main></body>
+</main>
+<script>
+// One language at a time: the one in the address (#ar), otherwise the browser's. Without a script the page shows both.
+(function () {
+  var all = document.querySelectorAll('section'), doc = document.documentElement;
+  function show() {
+    var l = location.hash === '#ar' || location.hash === '#en' ? location.hash.slice(1) : /^ar/i.test(navigator.language || '') ? 'ar' : 'en', i;
+    for (i = 0; i < all.length; i++) all[i].hidden = all[i].id !== l;
+    doc.lang = l; doc.dir = l === 'ar' ? 'rtl' : 'ltr';
+  }
+  addEventListener('hashchange', function () { show(); scrollTo(0, 0); });
+  show();
+})();
+</script>
+</body>
 </html>
