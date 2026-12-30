@@ -505,6 +505,86 @@
       "en": 70,
       "ar": 64
      }
+    },
+    {
+     "id": "v24",
+     "kind": "video",
+     "title": {
+      "en": "Attendance gaps",
+      "ar": "نواقص الحضور"
+     },
+     "url": {
+      "en": "https://youtu.be/K8Y9XJ2L-xY",
+      "ar": "https://youtu.be/lM4O7yvID5w"
+     },
+     "seconds": {
+      "en": 68,
+      "ar": 63
+     }
+    },
+    {
+     "id": "v25",
+     "kind": "video",
+     "title": {
+      "en": "Close the month",
+      "ar": "اقفل حضور الشهر"
+     },
+     "url": {
+      "en": "https://youtu.be/brWV1d2qwmw",
+      "ar": "https://youtu.be/20n1tjdCXcI"
+     },
+     "seconds": {
+      "en": 63,
+      "ar": 59
+     }
+    },
+    {
+     "id": "v26",
+     "kind": "video",
+     "title": {
+      "en": "Publish news",
+      "ar": "انشر خبر"
+     },
+     "url": {
+      "en": "https://youtu.be/LE5_mqs0K9g",
+      "ar": "https://youtu.be/HzpQX5OWC8I"
+     },
+     "seconds": {
+      "en": 61,
+      "ar": 58
+     }
+    },
+    {
+     "id": "v27",
+     "kind": "video",
+     "title": {
+      "en": "When a manager is away",
+      "ar": "لما المدير يكون غايب"
+     },
+     "url": {
+      "en": "https://youtu.be/ROVjR86HJ8k",
+      "ar": "https://youtu.be/PZQs_Xtp1J8"
+     },
+     "seconds": {
+      "en": 77,
+      "ar": 67
+     }
+    },
+    {
+     "id": "v28",
+     "kind": "video",
+     "title": {
+      "en": "Appraisals and reports",
+      "ar": "تقييم الأداء والتقارير"
+     },
+     "url": {
+      "en": "https://youtu.be/0jgOACbUoUM",
+      "ar": "https://youtu.be/H7XYWbYszCw"
+     },
+     "seconds": {
+      "en": 73,
+      "ar": 69
+     }
     }
    ],
    "for": "hr"
