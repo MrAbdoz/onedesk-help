@@ -1,0 +1,464 @@
+{
+ "guides": [
+  {
+   "who": "",
+   "hue": "white",
+   "name": [
+    "User manual",
+    "دليل الاستخدام"
+   ],
+   "what": [
+    "Step by step",
+    "خطوة بخطوة"
+   ],
+   "url": [
+    "https://mrabdoz.github.io/onedesk-help/movement/pdf/OneDesk-Movement-user-manual-EN.pdf",
+    "https://mrabdoz.github.io/onedesk-help/movement/pdf/OneDesk-Movement-user-manual-AR.pdf"
+   ]
+  },
+  {
+   "who": "ask",
+   "hue": "blue",
+   "name": [
+    "For people who ask",
+    "لأصحاب الطلبات"
+   ],
+   "what": [
+    "Quick guide",
+    "دليل سريع"
+   ],
+   "url": [
+    "https://mrabdoz.github.io/onedesk-help/movement/pdf/OneDesk-Movement-quick-guide-people-who-ask-EN.pdf",
+    "https://mrabdoz.github.io/onedesk-help/movement/pdf/OneDesk-Movement-quick-guide-people-who-ask-AR.pdf"
+   ]
+  },
+  {
+   "who": "drive",
+   "hue": "green",
+   "name": [
+    "For drivers and messengers",
+    "للسائقين والمناديب"
+   ],
+   "what": [
+    "Quick guide",
+    "دليل سريع"
+   ],
+   "url": [
+    "https://mrabdoz.github.io/onedesk-help/movement/pdf/OneDesk-Movement-quick-guide-drivers-and-messengers-EN.pdf",
+    "https://mrabdoz.github.io/onedesk-help/movement/pdf/OneDesk-Movement-quick-guide-drivers-and-messengers-AR.pdf"
+   ]
+  },
+  {
+   "who": "admin",
+   "hue": "black",
+   "name": [
+    "For the administration",
+    "للإدارة"
+   ],
+   "what": [
+    "Quick guide",
+    "دليل سريع"
+   ],
+   "url": [
+    "https://mrabdoz.github.io/onedesk-help/movement/pdf/OneDesk-Movement-quick-guide-administration-EN.pdf",
+    "https://mrabdoz.github.io/onedesk-help/movement/pdf/OneDesk-Movement-quick-guide-administration-AR.pdf"
+   ]
+  }
+ ],
+ "groups": [
+  {
+   "who": "start",
+   "hue": "white",
+   "name": [
+    "Start here",
+    "ابدأ من هنا"
+   ],
+   "films": [
+    {
+     "name": [
+      "One request, start to finish",
+      "طلب واحد من أوله لآخره"
+     ],
+     "time": [
+      91,
+      101
+     ],
+     "url": [
+      "",
+      ""
+     ]
+    },
+    {
+     "name": [
+      "Sign in for the first time",
+      "أول دخول على التطبيق"
+     ],
+     "time": [
+      113,
+      120
+     ],
+     "url": [
+      "",
+      ""
+     ]
+    }
+   ]
+  },
+  {
+   "who": "ask",
+   "hue": "blue",
+   "name": [
+    "For people who ask",
+    "لأصحاب الطلبات"
+   ],
+   "films": [
+    {
+     "name": [
+      "Quick guide",
+      "الدليل السريع"
+     ],
+     "time": [
+      57,
+      60
+     ],
+     "url": [
+      "",
+      ""
+     ]
+    },
+    {
+     "name": [
+      "Ask for a messenger",
+      "اطلب مندوب"
+     ],
+     "time": [
+      82,
+      89
+     ],
+     "url": [
+      "",
+      ""
+     ]
+    },
+    {
+     "name": [
+      "Ask for a car",
+      "اطلب عربية"
+     ],
+     "time": [
+      77,
+      79
+     ],
+     "url": [
+      "",
+      ""
+     ]
+    },
+    {
+     "name": [
+      "Ask for travel",
+      "اطلب سفر"
+     ],
+     "time": [
+      54,
+      57
+     ],
+     "url": [
+      "",
+      ""
+     ]
+    },
+    {
+     "name": [
+      "Follow, change or cancel",
+      "تابع طلبك، أو غيّره، أو إلغيه"
+     ],
+     "time": [
+      66,
+      71
+     ],
+     "url": [
+      "",
+      ""
+     ]
+    },
+    {
+     "name": [
+      "The place isn’t on the list",
+      "المكان مش في القائمة"
+     ],
+     "time": [
+      70,
+      74
+     ],
+     "url": [
+      "",
+      ""
+     ]
+    }
+   ]
+  },
+  {
+   "who": "drive",
+   "hue": "green",
+   "name": [
+    "For drivers and messengers",
+    "للسائقين والمناديب"
+   ],
+   "films": [
+    {
+     "name": [
+      "Quick guide",
+      "الدليل السريع"
+     ],
+     "time": [
+      65,
+      70
+     ],
+     "url": [
+      "",
+      ""
+     ]
+    },
+    {
+     "name": [
+      "A trip, for drivers",
+      "المشوار، للسواقين"
+     ],
+     "time": [
+      69,
+      68
+     ],
+     "url": [
+      "",
+      ""
+     ]
+    },
+    {
+     "name": [
+      "An errand, for messengers",
+      "مشوار المندوب"
+     ],
+     "time": [
+      63,
+      63
+     ],
+     "url": [
+      "",
+      ""
+     ]
+    },
+    {
+     "name": [
+      "Receipts",
+      "الإيصالات"
+     ],
+     "time": [
+      62,
+      62
+     ],
+     "url": [
+      "",
+      ""
+     ]
+    },
+    {
+     "name": [
+      "When something goes wrong",
+      "لو حصلت مشكلة"
+     ],
+     "time": [
+      60,
+      60
+     ],
+     "url": [
+      "",
+      ""
+     ]
+    }
+   ]
+  },
+  {
+   "who": "admin",
+   "hue": "black",
+   "name": [
+    "For the administration",
+    "للإدارة"
+   ],
+   "films": [
+    {
+     "name": [
+      "Quick guide",
+      "الدليل السريع"
+     ],
+     "time": [
+      80,
+      82
+     ],
+     "url": [
+      "",
+      ""
+     ]
+    },
+    {
+     "name": [
+      "Give out the requests",
+      "وزّع الطلبات"
+     ],
+     "time": [
+      86,
+      93
+     ],
+     "url": [
+      "",
+      ""
+     ]
+    },
+    {
+     "name": [
+      "The live map",
+      "الخريطة لحظة بلحظة"
+     ],
+     "time": [
+      50,
+      56
+     ],
+     "url": [
+      "",
+      ""
+     ]
+    },
+    {
+     "name": [
+      "Drivers and cars",
+      "السواقين والعربيات"
+     ],
+     "time": [
+      73,
+      83
+     ],
+     "url": [
+      "",
+      ""
+     ]
+    },
+    {
+     "name": [
+      "People and invitations",
+      "الناس والدعوات"
+     ],
+     "time": [
+      71,
+      79
+     ],
+     "url": [
+      "",
+      ""
+     ]
+    },
+    {
+     "name": [
+      "Banks, branches and places",
+      "البنوك والفروع والأماكن"
+     ],
+     "time": [
+      71,
+      76
+     ],
+     "url": [
+      "",
+      ""
+     ]
+    },
+    {
+     "name": [
+      "Receipts, from the photo to the money",
+      "الإيصالات، من الصورة للفلوس"
+     ],
+     "time": [
+      76,
+      76
+     ],
+     "url": [
+      "",
+      ""
+     ]
+    },
+    {
+     "name": [
+      "Overtime",
+      "الساعات الإضافية"
+     ],
+     "time": [
+      44,
+      42
+     ],
+     "url": [
+      "",
+      ""
+     ]
+    },
+    {
+     "name": [
+      "Travel turns",
+      "دور السفر"
+     ],
+     "time": [
+      48,
+      52
+     ],
+     "url": [
+      "",
+      ""
+     ]
+    },
+    {
+     "name": [
+      "Reports and history",
+      "التقارير والسجل"
+     ],
+     "time": [
+      56,
+      59
+     ],
+     "url": [
+      "",
+      ""
+     ]
+    },
+    {
+     "name": [
+      "Settings",
+      "الإعدادات"
+     ],
+     "time": [
+      56,
+      60
+     ],
+     "url": [
+      "",
+      ""
+     ]
+    },
+    {
+     "name": [
+      "The administration on the phone",
+      "الإدارة على الموبايل"
+     ],
+     "time": [
+      62,
+      67
+     ],
+     "url": [
+      "",
+      ""
+     ]
+    }
+   ]
+  }
+ ],
+ "foot": [
+  "The people and the data in the videos are made up, and the voices are made with AI.",
+  "الأسماء والبيانات اللي في الفيديوهات مش حقيقية، والأصوات معمولة بالذكاء الاصطناعي."
+ ]
+}
